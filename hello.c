@@ -19,3 +19,5 @@ int main(void)
         return 0;
     }
 }
+
+// in this file i learned a bit about printf, declaring variables and using if else conditionals
