@@ -11,3 +11,5 @@ int main(void)
 
     return 0;
 }
+
+// prompt user, get an input and deliver an output, declare a char array

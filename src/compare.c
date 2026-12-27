@@ -17,3 +17,5 @@ int main(void)
         printf("Both numbers are the same\n");
     }
 }
+
+// if else conditionals and variables
