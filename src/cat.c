@@ -1,4 +1,33 @@
+#include <stdbool.h>
 #include <stdio.h>
+
+int main(void)
+{
+    int times = 0;
+    printf("How many times should the cat meow? \n");
+    scanf("%i", &times);
+    while (true)
+    {
+        if (times > 0)
+        {
+            break;
+        }
+        else
+        {
+            printf("How many times should the cat meow? \n");
+            scanf("%i", &times);
+        }
+    }
+
+    for (int i = 0; i < times; i++)
+    {
+        printf("meow\n");
+    }
+}
+
+// while and for loops
+
+/* old code
 
 int main(void)
 {
@@ -11,4 +40,4 @@ int main(void)
     }
 }
 
-// while loops
+*/
